@@ -1,8 +1,8 @@
 globalThis.peledexStatus = {
-  "checkedAt": "2026-12-03T23:54:32.984Z",
+  "checkedAt": "2026-12-04T00:04:27.521Z",
   "services": {
     "landing": {
-      "state": "down",
+      "state": "up",
       "days": {
         "2026-11-25": {
           "up": 79,
@@ -37,13 +37,13 @@ globalThis.peledexStatus = {
           "down": 0
         },
         "2026-12-03": {
-          "up": 91,
+          "up": 92,
           "down": 3
         }
       }
     },
     "health": {
-      "state": "down",
+      "state": "up",
       "days": {
         "2026-11-25": {
           "up": 76,
@@ -78,7 +78,7 @@ globalThis.peledexStatus = {
           "down": 0
         },
         "2026-12-03": {
-          "up": 91,
+          "up": 92,
           "down": 3
         }
       }
