@@ -1,5 +1,5 @@
 globalThis.peledexStatus = {
-  "checkedAt": "2026-12-18T02:53:43.814Z",
+  "checkedAt": "2026-12-18T03:00:38.657Z",
   "services": {
     "landing": {
       "state": "down",
@@ -95,6 +95,10 @@ globalThis.peledexStatus = {
         "2026-12-17": {
           "up": 0,
           "down": 176
+        },
+        "2026-12-18": {
+          "up": 0,
+          "down": 1
         }
       }
     },
@@ -192,6 +196,10 @@ globalThis.peledexStatus = {
         "2026-12-17": {
           "up": 0,
           "down": 176
+        },
+        "2026-12-18": {
+          "up": 0,
+          "down": 1
         }
       }
     }
